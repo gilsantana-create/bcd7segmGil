@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Este es un ejercicio para probar las herramientas. Es un BCD a 7 segmentos.
 
 ## How to test
 
