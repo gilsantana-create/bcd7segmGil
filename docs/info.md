@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Este es un ejercicio para probar las herramientas . Es un BCD a 7 segmentos.
+This is an exercise to test the tools. It's a 7-segment BCD. Camp exercice.
 
 ## How to test
 
