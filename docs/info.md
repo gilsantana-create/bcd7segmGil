@@ -13,8 +13,8 @@ This is an exercise to test the tools. It's a 7-segment BCD. Camp exercice.
 
 ## How to test
 
-Explain how to use your project
+This is an exercise to test the tools
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+This is an exercise to test the tools
