@@ -13,8 +13,8 @@ This is an exercise to test the tools. It's a 7-segment BCD. Camp exercice.
 
 ## How to test
 
-This is an exercise to test the tools
+This is an exercise to test the tools.
 
 ## External hardware
 
-This is an exercise to test the tools
+It's a 7-segment BCD
